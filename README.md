@@ -64,13 +64,13 @@ Data acquisition was performed manually due to the lack of API access, while the
 
 Import volumes, trade values, market shares and key market participants.
 
-![Market Overview](market-overview.png)
+![Market Overview](market-overview.jpg)
 
 ### CFR Price Benchmarking
 
 Comparative pricing analysis of the top 15 importers and exporters.
 
-![CFR Price Benchmarking](price-benchmarking.png)
+![CFR Price Benchmarking](price-benchmarking.jpg)
 
 ## 7. Business Impact
 
