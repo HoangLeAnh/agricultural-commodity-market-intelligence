@@ -72,14 +72,28 @@ Comparative pricing analysis of the top 15 importers and exporters.
 
 ![CFR Price Benchmarking](price-benchmarking.jpg)
 
-## 7. Business Impact
+## 7. Project Deliverables
+
+- Interactive Power BI dashboards
+- Monthly market intelligence reports
+- AI-assisted market analysis upon request
+
+### Sample Report – Philippines
+
+- Commodities: Corn, Wheat and Soybean Meal
+- Reporting Period: January 2019 – May 2026
+- Format: PDF
+
+**[View Full Market Intelligence Report (PDF)](philippines-market-report.pdf)**
+
+## 8. Business Impact
 
 - Replaced the previous market reporting process with a semi-automated workflow.
 - Achieved a monthly reporting preparation and quality assurance time of approximately one hour.
 - Established consistent naming conventions, measurement units and calculation methodologies across multiple datasets.
 - Supported management decisions through timely market intelligence and competitive positioning analysis.
 
-## 8. Project Deliverables
+## 9. Project Deliverables
 
 - Interactive Power BI dashboards
 - Monthly market intelligence reports
