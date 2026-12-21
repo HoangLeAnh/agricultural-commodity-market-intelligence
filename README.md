@@ -4,9 +4,7 @@
 
 Data Analytics | Business Intelligence | Commodity Trading
 
-🌽 🌾 🫘
-
-🇵🇭　🇧🇷　🇺🇸　🇹🇭　🇦🇷
+🌽 🌾 🫘 🇵🇭　🇧🇷　🇺🇸　🇹🇭　🇦🇷
 
 ---
 
