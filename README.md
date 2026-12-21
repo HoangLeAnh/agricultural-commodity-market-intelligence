@@ -84,7 +84,7 @@ Comparative pricing analysis of the top 15 importers and exporters.
 - Reporting Period: January 2019 – May 2026
 - Format: PDF
 
-**[View Full Market Intelligence Report (PDF)](philippines-market-report.pdf)**
+**[View Full Market Intelligence Report (PDF)](phl-market-report.pdf)**
 
 ## 8. Business Impact
 
