@@ -1,7 +1,14 @@
 
+
 # Agricultural Commodity Market Intelligence
 
-End-to-end Data Analytics | Business Intelligence | Commodity Trading
+Data Analytics | Business Intelligence | Commodity Trading
+
+🌽 🌾 🫘
+
+🇵🇭　🇧🇷　🇺🇸　🇹🇭　🇦🇷
+
+---
 
 ## 1. Project Overview
 
