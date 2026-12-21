@@ -58,14 +58,28 @@ Data acquisition was performed manually due to the lack of API access, while the
 - Competitive positioning analysis
 - Monthly, quarterly and year-over-year comparisons
 
-## 6. Business Impact
+## 6. Dashboard Preview
+
+### Market Overview
+
+Import volumes, trade values, market shares and key market participants.
+
+![Market Overview](market-overview.png)
+
+### CFR Price Benchmarking
+
+Comparative pricing analysis of the top 15 importers and exporters.
+
+![CFR Price Benchmarking](price-benchmarking.png)
+
+## 7. Business Impact
 
 - Replaced the previous market reporting process with a semi-automated workflow.
 - Achieved a monthly reporting preparation and quality assurance time of approximately one hour.
 - Established consistent naming conventions, measurement units and calculation methodologies across multiple datasets.
 - Supported management decisions through timely market intelligence and competitive positioning analysis.
 
-## 7. Project Deliverables
+## 8. Project Deliverables
 
 - Interactive Power BI dashboards
 - Monthly market intelligence reports
