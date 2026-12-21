@@ -70,7 +70,7 @@ Import volumes, trade values, market shares and key market participants.
 
 Comparative pricing analysis of the top 15 importers and exporters.
 
-![CFR Price Benchmarking](price-benchmark.jpg)
+![CFR Price Benchmarking](price-benchmarking.jpg)
 
 ## 7. Business Impact
 
